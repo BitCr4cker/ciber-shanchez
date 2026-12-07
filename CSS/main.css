@@ -1,0 +1,456 @@
+/* Estils de Ciber Shanchez */
+/* colors de la paleta: #0A0E1A #0D1B2A #1B263B #2E3A59 #3D5A80 #C1121F #E63946 */
+
+/* base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #0D1B2A;
+    color: #E8ECF2;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+}
+
+a {
+    color: #E8ECF2;
+}
+
+a:hover {
+    color: #E63946;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #E63946;
+}
+
+/* capçalera */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5% 0;
+    background-color: #0A0E1A;
+    border-bottom: 1px solid #2E3A59;
+}
+
+.logo {
+    width: auto;
+    height: 64px;
+}
+
+.part_superior a {
+    margin-left: 10px;
+    padding: 8px 16px;
+    border: 1px solid #3D5A80;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.menu {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 10px 0;
+    color: #A7B2C4;
+    text-decoration: none;
+    border-bottom: 3px solid #0A0E1A;
+}
+
+.menu a:hover {
+    color: #E8ECF2;
+    border-bottom-color: #E63946;
+}
+
+/* botons vermells */
+.boto,
+.part_superior .boto {
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: #C1121F;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boto:hover,
+.part_superior .boto:hover {
+    background-color: #E63946;
+    color: white;
+}
+
+main {
+    flex: 1;
+    padding: 20px 5% 60px;
+}
+
+/* inici */
+.bloc_identitat {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+    background-color: #1B263B;
+    border-radius: 10px;
+}
+
+.identitat_text {
+    flex: 1;
+}
+
+.foto_creador {
+    width: 260px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.bloc_seccions {
+    margin-top: 50px;
+}
+
+.graella_seccions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.seccio {
+    flex: 1 1 300px;
+    padding: 5px 20px;
+    border: 1px solid #2E3A59;
+    border-radius: 10px;
+}
+
+.seccio:hover {
+    border-color: #E63946;
+}
+
+.seccio a {
+    text-decoration: none;
+}
+
+.seccio p {
+        color: #A7B2C4;
+}
+
+/* pagines de les seccions */
+.pagina_seccio {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.titol_seccio {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.barra_lateral {
+    width: 230px;
+    padding-right: 20px;
+    border-right: 1px solid #2E3A59;
+}
+
+.barra_lateral h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+}
+
+.barra_lateral ul {
+    padding-left: 18px;
+}
+
+.barra_lateral li {
+    margin-bottom: 8px;
+}
+
+.contingut {
+    flex: 1;
+    min-width: 0;
+    max-width: 750px;
+}
+
+.contingut h2 {
+    margin-top: 0;
+    padding-top: 10px;
+}
+
+dt {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+dd {
+    color: #A7B2C4;
+}
+
+pre,
+code {
+    font-family: Consolas, "Courier New", monospace;
+}
+
+pre {
+    padding: 15px;
+    background-color: #0A0E1A;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+mark {
+    background-color: #C1121F;
+    color: white;
+}
+
+blockquote {
+    margin: 15px 0;
+    padding: 10px 20px;
+    border-left: 4px solid #C1121F;
+    font-style: italic;
+}
+
+/* formularis */
+.formulari {
+    max-width: 600px;
+}
+
+fieldset {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #2E3A59;
+    border-radius: 10px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #0A0E1A;
+    color: #E8ECF2;
+    border: 1px solid #3D5A80;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.consentiment {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.consentiment input {
+    width: auto;
+}
+
+.consentiment label {
+    margin: 0;
+}
+
+/* iniciar sessió */
+.caixa_login {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 10px 30px 20px;
+    background-color: #1B263B;
+    border-radius: 10px;
+}
+
+.caixa_login .boto {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* plans */
+.graella_plans {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pla {
+    flex: 1 1 260px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px 25px 25px;
+    background-color: #1B263B;
+    border: 2px solid #1B263B;
+    border-radius: 10px;
+}
+
+.pla:nth-child(2) {
+    border-color: #E63946;
+}
+
+.pla strong {
+    font-size: 1.6rem;
+}
+
+.pla .boto {
+    margin-top: auto;
+    text-align: center;
+}
+
+/* taula */
+.taula_contenidor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding-bottom: 8px;
+    text-align: left;
+    color: #A7B2C4;
+}
+
+th,
+td {
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 1px solid #2E3A59;
+}
+
+tr:first-child th {
+    background-color: #1B263B;
+}
+
+.text_legal {
+    max-width: 800px;
+}
+
+/* peu */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px 5%;
+    background-color: #0A0E1A;
+    color: #A7B2C4;
+    font-size: 0.9rem;
+}
+
+footer h2 {
+    font-size: 1rem;
+    color: #E8ECF2;
+}
+
+footer ul {
+    padding: 0;
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 6px;
+}
+
+/* mòbil */
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px 0;
+    }
+
+    .logo {
+        height: 50px;
+    }
+
+    .part_superior a,
+    .part_superior .boto {
+        margin-left: 5px;
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .menu ul {
+        gap: 0 20px;
+    }
+
+    main {
+        padding: 10px 20px 40px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .bloc_identitat {
+        flex-direction: column-reverse;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .foto_creador {
+        width: 180px;
+    }
+
+    .barra_lateral {
+        width: 100%;
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid #2E3A59;
+    }
+
+    .seccio h3 a,
+    footer li a {
+        display: inline-block;
+        padding: 12px 0;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 20px;
+    }
+}

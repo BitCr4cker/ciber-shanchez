@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacte | Ciber Shanchez</title>
+    <meta name="description" content="Contacta amb Ciber Shanchez per resoldre dubtes sobre el curs de ciberseguretat.">
+    <meta name="keywords" content="ciberseguretat, curs de ciberseguretat, seguretat informàtica, contacte, formulari">
+    <meta name="author" content="Mohamed Amine El Kharbouchi">
+    <link rel="icon" type="image/png" href="../IMG/favicon.png">
+    <link rel="stylesheet" href="../CSS/main.css">
+</head>
+<body>
+
+    <header class="capcalera">
+        <a href="../index.html" class="logo_enllac">
+            <img src="../IMG/logo_retallat.png" alt="Logotip de Ciber Shanchez, curs de ciberseguretat" class="logo" width="90" height="71">
+        </a>
+
+        <nav class="part_superior" aria-label="Accés d'usuari">
+            <a href="../Sub_pagines/iniciar_sessio.html">Iniciar sessió</a>
+            <a href="../Sub_pagines/obtenir_oferta.html" class="boto">Obtenir oferta</a>
+        </nav>
+
+        <nav class="menu" aria-label="Navegació principal">
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="../Sub_pagines/serveis.html">Serveis</a></li>
+                <li><a href="../Sub_pagines/sobre_nosaltres.html">Sobre nosaltres</a></li>
+                <li><a href="../Sub_pagines/contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Formulari de contacte</h1>
+        <p>Tens dubtes sobre el curs o sobre algun pla? Omple el formulari i et respondrem en un termini de 48 hores. Els camps obligatoris són tots excepte el telèfon.</p>
+        <form class="formulari" action="#" method="post">
+            <fieldset>
+                <legend>Les teves dades personals</legend>
+
+                <label for="nom">Nom i cognoms:</label>
+                <input type="text" id="nom" name="nom" placeholder="Introdueix el teu nom i cognoms" required>
+
+                <label for="correu">Correu electrònic:</label>
+                <input type="email" id="correu" name="correu" placeholder="nom@exemple.com" required>
+
+                <label for="telefon">Telèfon:</label>
+                <input type="text" id="telefon" name="telefon" placeholder="Introdueix el teu número de telèfon">
+            </fieldset>
+
+            <fieldset>
+                <legend>El teu missatge</legend>
+
+                <label for="tipus">Tipus de consulta:</label>
+                <select id="tipus" name="tipus">
+                    <option value="informacio">Informació sobre el curs</option>
+                    <option value="preus">Preus i plans</option>
+                    <option value="altres">Altres</option>
+                </select>
+
+                <label for="assumpte">Assumpte:</label>
+                <input type="text" id="assumpte" name="assumpte" placeholder="Explica de què va el missatge" required>
+
+                <label for="missatge">Missatge:</label>
+                <textarea id="missatge" name="missatge" rows="6" required></textarea>
+            </fieldset>
+
+            <!-- RGPD: consentiment explícit, sense marcar per defecte -->
+            <div class="consentiment">
+                <input type="checkbox" id="consentiment" name="consentiment" required>
+                <label for="consentiment">He llegit i accepto la <a href="../Sub_pagines/privacitat.html">política de privadesa</a> i el tractament de les meves dades per respondre la consulta.</label>
+            </div>
+
+            <button type="submit" class="boto">Enviar</button>
+        </form>
+    </main>
+
+    <footer class="peu">
+        <div class="peu_marca">
+            <img src="../IMG/imagen_footer.png" alt="Logotip de Ciber Shanchez" width="167" height="49">
+            <p>&copy; 2026 Ciber Shanchez. Tots els drets reservats.</p>
+        </div>
+
+        <!-- Microformat hCard (classes vcard, fn, org, email, tel) -->
+        <section class="peu_contacte vcard">
+            <h2>Contacte</h2>
+            <p>
+                <span class="fn org">Ciber Shanchez</span><br>
+                <!-- POSA LES TEVES DADES REALS O FICTÍCIES -->
+                Correu: <a class="email" href="mailto:info@cibershanchez.cat">info@cibershanchez.cat</a><br>
+                Telèfon: <a class="tel" href="tel:+34600000000">600 000 000</a>
+            </p>
+        </section>
+
+        <nav class="peu_enllacos" aria-label="Enllaços d'interès">
+            <h2>Enllaços d'interès</h2>
+            <ul>
+                <li><a href="../Sub_pagines/privacitat.html">Política de privadesa</a></li>
+                <li><a href="../Sub_pagines/contacte.html">Formulari de contacte</a></li>
+                <li><a href="https://www.incibe.es/" target="_blank">INCIBE</a> (s'obre en una pestanya nova)</li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criptografia | Ciber Shanchez</title>
+    <meta name="description" content="Secció 3 del curs Ciber Shanchez: xifratge simètric i asimètric, funcions hash i com funcionen els certificats i l'HTTPS.">
+    <meta name="keywords" content="ciberseguretat, criptografia, xifratge, hash, certificats digitals, HTTPS">
+    <meta name="author" content="Mohamed Amine El Kharbouchi">
+    <link rel="icon" type="image/png" href="../IMG/favicon.png">
+    <link rel="stylesheet" href="../CSS/main.css">
+</head>
+<body>
+
+    <header class="capcalera">
+        <a href="../index.html" class="logo_enllac">
+            <img src="../IMG/logo_retallat.png" alt="Logotip de Ciber Shanchez, curs de ciberseguretat" class="logo" width="90" height="71">
+        </a>
+
+        <nav class="part_superior" aria-label="Accés d'usuari">
+            <a href="../Sub_pagines/iniciar_sessio.html">Iniciar sessió</a>
+            <a href="../Sub_pagines/obtenir_oferta.html" class="boto">Obtenir oferta</a>
+        </nav>
+
+        <nav class="menu" aria-label="Navegació principal">
+            <ul>
+                <li><a href="../index.html">Inici</a></li>
+                <li><a href="../Sub_pagines/serveis.html">Serveis</a></li>
+                <li><a href="../Sub_pagines/sobre_nosaltres.html">Sobre nosaltres</a></li>
+                <li><a href="../Sub_pagines/contacte.html">Contacte</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina_seccio">
+        <h1 class="titol_seccio">Secció 3: Criptografia</h1>
+
+        <aside class="barra_lateral">
+            <nav aria-label="Temes i subtemes de la secció">
+                <h2>Temes</h2>
+                <ul>
+                    <li><a href="#tema1">Xifratge simètric i asimètric</a></li>
+                    <li><a href="#tema2">Funcions hash</a></li>
+                    <li><a href="#tema3">Certificats i HTTPS</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="contingut">
+                <section id="tema1">
+                    <h2>Xifratge simètric i asimètric</h2>
+                    <p>Xifrar és transformar un missatge perquè només el pugui llegir qui té la clau.</p>
+                    <dl>
+                        <dt>Xifratge simètric</dt>
+                        <dd>Es fa servir la mateixa clau per xifrar i desxifrar. És ràpid. Exemple: <abbr title="Advanced Encryption Standard">AES</abbr>.</dd>
+                        <dt>Xifratge asimètric</dt>
+                        <dd>Cada persona té una clau pública i una clau privada. El que es xifra amb una només es pot desxifrar amb l'altra. Exemple: <abbr title="Rivest, Shamir i Adleman">RSA</abbr>.</dd>
+                    </dl>
+                </section>
+                <section id="tema2">
+                    <h2>Funcions hash</h2>
+                    <p>Una funció hash converteix qualsevol fitxer en una empremta de longitud fixa. Si el fitxer canvia una sola lletra, l'empremta canvia del tot.</p>
+                    <p><mark>Un hash no es pot desxifrar</mark>: per això s'utilitza per guardar contrasenyes i per comprovar que una descàrrega no s'ha modificat.</p>
+                    <pre><code>sha256sum imatge.iso</code></pre>
+                </section>
+                <section id="tema3">
+                    <h2>Certificats i HTTPS</h2>
+                    <p>L'<abbr title="Hypertext Transfer Protocol Secure">HTTPS</abbr> xifra la connexió entre el navegador i el servidor. El certificat digital demostra que el servidor és qui diu ser.</p>
+                    <ol>
+                        <li>Comprova que l'adreça comença per <code>https://</code>.</li>
+                        <li>Mira que el nom del domini sigui exactament el que esperes.</li>
+                        <li>Si el navegador avisa que el certificat no és vàlid, no hi introdueixis dades.</li>
+                    </ol>
+                </section>
+        </div>
+    </main>
+
+    <footer class="peu">
+        <div class="peu_marca">
+            <img src="../IMG/imagen_footer.png" alt="Logotip de Ciber Shanchez" width="167" height="49">
+            <p>&copy; 2026 Ciber Shanchez. Tots els drets reservats.</p>
+        </div>
+
+        <!-- Microformat hCard (classes vcard, fn, org, email, tel) -->
+        <section class="peu_contacte vcard">
+            <h2>Contacte</h2>
+            <p>
+                <span class="fn org">Ciber Shanchez</span><br>
+                <!-- POSA LES TEVES DADES REALS O FICTÍCIES -->
+                Correu: <a class="email" href="mailto:info@cibershanchez.cat">info@cibershanchez.cat</a><br>
+                Telèfon: <a class="tel" href="tel:+34600000000">600 000 000</a>
+            </p>
+        </section>
+
+        <nav class="peu_enllacos" aria-label="Enllaços d'interès">
+            <h2>Enllaços d'interès</h2>
+            <ul>
+                <li><a href="../Sub_pagines/privacitat.html">Política de privadesa</a></li>
+                <li><a href="../Sub_pagines/contacte.html">Formulari de contacte</a></li>
+                <li><a href="https://www.incibe.es/" target="_blank">INCIBE</a> (s'obre en una pestanya nova)</li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
